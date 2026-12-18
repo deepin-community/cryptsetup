@@ -7,3 +7,4 @@ CVE-2026-154193.patch
 CVE-2026-154194.patch
 CVE-2026-154196.patch
 CVE-2026-154198-null-cipher-detection.patch
+CVE-2026-154191.patch

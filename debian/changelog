@@ -1,3 +1,12 @@
+cryptsetup (2:2.8.7-1deepin5) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-154191 (medium) - LUKS2: Fail PBKDF2 digest
+    verification for malformed digests   Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/955792cd7a867bb0a6aaa5cd391b6a73917e4ff0
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 14:36:03 +0800
+
 cryptsetup (2:2.8.7-1deepin4) unstable; urgency=medium
 
   * fix(cve): CVE-2026-154198 (medium) - LUKS1: harden detection of null
