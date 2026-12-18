@@ -22,6 +22,10 @@ cryptsetup (2:2.8.7-1deepin4) unstable; urgency=medium
     by other users in by-name lookup   Upstream:
     https://gitlab.com/cryptsetup/cryptsetup/-
     /commit/ecf877b8f811e4af937cbfdd31cd473ed8be2859
+  * fix(cve): CVE-2026-154196 (medium) - Wipe area between LUKS2 header
+    and data offset after encryption.   Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/342540ed25691e58d80d78eeb69436af70a182b0
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 19 Dec 2026 04:04:23 +0800
 
