@@ -1,6 +1,10 @@
 cryptsetup (2:2.8.7-1deepin3) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
+  * fix(cve): CVE-2026-154191 (medium) - LUKS2: Fail PBKDF2 digest
+    verification for malformed digests   Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/955792cd7a867bb0a6aaa5cd391b6a73917e4ff0
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 10:07:34 +0800
 
