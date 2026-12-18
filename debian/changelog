@@ -7,6 +7,12 @@ cryptsetup (2:2.8.7-1deepin4) unstable; urgency=medium
     cipher specification for on-disk metadata   Upstream:
     https://gitlab.com/cryptsetup/cryptsetup/-
     /commit/f438278ef0dacf09b0857455dbf86e5bbcb62484
+  * fix(cve): CVE-2026-154195 (high) - opal: fix off-by-one in OPAL key
+    length checks and reject volume keys longer than OPAL_KEY_LEN_MAX
+    Upstream:
+    https://github.com/mbroz/cryptsetup/commit/7ce1ce53f19fd6267a000d77d
+    177e64ffd040084,https://github.com/mbroz/cryptsetup/commit/388596d76
+    cae2178ead4be0a4378ca94240af902
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 19 Dec 2026 04:04:23 +0800
 
