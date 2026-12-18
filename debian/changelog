@@ -18,6 +18,10 @@ cryptsetup (2:2.8.7-1deepin4) unstable; urgency=medium
     /commit/e17476354ef8c6a5edf99623f895b9a05d8b13cd,https://gitlab.com/
     cryptsetup/cryptsetup/-
     /commit/0c01a00180acef32804e3b4f5e61e2bf5ad7ca07
+  * fix(cve): CVE-2026-154194 (medium) - Do not accept kernel keys owned
+    by other users in by-name lookup   Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/ecf877b8f811e4af937cbfdd31cd473ed8be2859
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 19 Dec 2026 04:04:23 +0800
 
