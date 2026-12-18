@@ -1,3 +1,4 @@
 Exclude-reencryption-compat-test-from-Makefile.localtest.patch
 Fix-quote-printf-arguments-in-tests-generators.patch
 CVE-2026-154198.patch
+CVE-2026-154197.patch
