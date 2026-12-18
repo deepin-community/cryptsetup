@@ -1,3 +1,34 @@
+cryptsetup (2:2.8.7-1deepin4) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-154198 (medium) - LUKS1: harden detection of null
+    cipher   Upstream: https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/e9b2b3334c0b31a2d28dffd2709acac0ed208ba0
+  * fix(cve): CVE-2026-154197 (high) - LUKS: Enforce validation of
+    cipher specification for on-disk metadata   Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/f438278ef0dacf09b0857455dbf86e5bbcb62484
+  * fix(cve): CVE-2026-154195 (high) - opal: fix off-by-one in OPAL key
+    length checks and reject volume keys longer than OPAL_KEY_LEN_MAX
+    Upstream:
+    https://github.com/mbroz/cryptsetup/commit/7ce1ce53f19fd6267a000d77d
+    177e64ffd040084,https://github.com/mbroz/cryptsetup/commit/388596d76
+    cae2178ead4be0a4378ca94240af902
+  * fix(cve): CVE-2026-154193 (medium) - Add OPAL2 segment digest.
+    Upstream: https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/e17476354ef8c6a5edf99623f895b9a05d8b13cd,https://gitlab.com/
+    cryptsetup/cryptsetup/-
+    /commit/0c01a00180acef32804e3b4f5e61e2bf5ad7ca07
+  * fix(cve): CVE-2026-154194 (medium) - Do not accept kernel keys owned
+    by other users in by-name lookup   Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/ecf877b8f811e4af937cbfdd31cd473ed8be2859
+  * fix(cve): CVE-2026-154196 (medium) - Wipe area between LUKS2 header
+    and data offset after encryption.   Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-
+    /commit/342540ed25691e58d80d78eeb69436af70a182b0
+
+ -- deepin-ci-robot <packages@deepin.org>  Sat, 19 Dec 2026 04:04:23 +0800
+
 cryptsetup (2:2.8.7-1deepin3) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
