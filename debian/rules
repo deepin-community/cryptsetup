@@ -26,7 +26,8 @@ override_dh_auto_configure:
 	dh_auto_configure -- $(CONFFLAGS) \
 		--with-tmpfilesdir=/usr/lib/tmpfiles.d \
 		--enable-shared \
-		--enable-cryptsetup-reencrypt
+		--enable-cryptsetup-reencrypt \
+		--enable-enforce-opal-segment-digest
 
 execute_after_dh_auto_build:
 	# build askpass and passdev keyscripts

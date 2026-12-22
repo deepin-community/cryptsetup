@@ -6,6 +6,7 @@ libcryptsetup.so.12 libcryptsetup12 #MINVER#
  CRYPTSETUP_2.6@CRYPTSETUP_2.6 2:2.6
  CRYPTSETUP_2.7@CRYPTSETUP_2.7 2:2.7
  CRYPTSETUP_2.8@CRYPTSETUP_2.8 2:2.8
+ CRYPTSETUP_2.8.9@CRYPTSETUP_2.8.9 2:2.8.7-1deepin4
  crypt_activate_by_keyfile@CRYPTSETUP_2.0 2:1.4
  crypt_activate_by_keyfile_offset@CRYPTSETUP_2.0 2:1.4.3
  crypt_activate_by_keyring@CRYPTSETUP_2.0 2:2.0
@@ -114,6 +115,7 @@ libcryptsetup.so.12 libcryptsetup12 #MINVER#
  crypt_reencrypt_run@CRYPTSETUP_2.4 2:2.4
  crypt_reencrypt_status@CRYPTSETUP_2.0 2:2.2
  crypt_repair@CRYPTSETUP_2.0 2:1.4.3
+ crypt_repair_opal@CRYPTSETUP_2.8.9 2:2.8.7-1deepin4
  crypt_resize@CRYPTSETUP_2.0 2:1.4
  crypt_resume_by_keyfile@CRYPTSETUP_2.0 2:1.4
  crypt_resume_by_keyfile_device_offset@CRYPTSETUP_2.0 2:2.0.1
