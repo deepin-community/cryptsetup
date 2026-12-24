@@ -1,13 +1,24 @@
 cryptsetup (2:2.8.7-1deepin5) unstable; urgency=medium
 
   * fix(cve): CVE-2026-154191 (medium) - LUKS2: Fail PBKDF2 digest
-    verification for malformed digests   Upstream:
-    https://gitlab.com/cryptsetup/cryptsetup/-
-    /commit/955792cd7a867bb0a6aaa5cd391b6a73917e4ff0
+    verification for malformed digests (upstream fix consists of three
+    commits).
+    Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-/commit/
+    955792cd7a867bb0a6aaa5cd391b6a73917e4ff0,
+    https://gitlab.com/cryptsetup/cryptsetup/-/commit/
+    4b7028b11b566192b16c3f30a2a664ebed5485f9,
+    https://gitlab.com/cryptsetup/cryptsetup/-/commit/
+    4eea3f627bc7ffdd286c153116a92d55a7b59e5b
   * fix(cve): CVE-2026-154192 (medium) - Reject reencrypt backup
-    segments without requirement flag   Upstream:
-    https://github.com/mbroz/cryptsetup/commit/81e7695a5cf6167a075b5b4f0
-    2d55fbf94564396
+    segments without requirement flag.
+    Upstream:
+    https://gitlab.com/cryptsetup/cryptsetup/-/commit/
+    e99825835b11bd075a68946991adad17e0058711,
+    https://github.com/mbroz/cryptsetup/commit/
+    81e7695a5cf6167a075b5b4f02d55fbf94564396
+  * tests: Add the three new LUKS2 test generators to tests/meson.build
+    test_files_to_copy so meson test builds find them.
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 14:36:03 +0800
 
