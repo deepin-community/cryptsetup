@@ -17,8 +17,6 @@ cryptsetup (2:2.8.7-1deepin5) unstable; urgency=medium
     e99825835b11bd075a68946991adad17e0058711,
     https://github.com/mbroz/cryptsetup/commit/
     81e7695a5cf6167a075b5b4f02d55fbf94564396
-  * tests: Add the three new LUKS2 test generators to tests/meson.build
-    test_files_to_copy so meson test builds find them.
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 24 Dec 2026 14:36:03 +0800
 

@@ -9,4 +9,3 @@ CVE-2026-154196.patch
 CVE-2026-154198-null-cipher-detection.patch
 CVE-2026-154191.patch
 CVE-2026-154192.patch
-tests-meson-add-new-generator-scripts.patch
